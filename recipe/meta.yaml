@@ -1,5 +1,5 @@
 {% set name = "icalendar-searcher" %}
-{% set version = "1.3.0" %}
+{% set version = "1.4.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/icalendar_searcher-{{ version }}.tar.gz
-  sha256: 9cf9b881c54b596bf5867e226fd7044603a124d6bb3cf879171854d39027475e
+  sha256: 572abdb5ca075af41ad12358e03428f607016177cbba910982fabe99b37691c7
 
 build:
   noarch: python
