@@ -24,7 +24,7 @@ requirements:
   run:
     - python >={{ python_min }}
     - icalendar >=6.2.0
-    - recurring-ical-events >=3.8.0
+    - recurring-ical-events >=3.10.0
 
 test:
   imports:
